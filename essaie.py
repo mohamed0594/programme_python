@@ -25,9 +25,43 @@
 #     facture = (10*0.3) +(20*0.25)+(nombre_photocopie -30)*0.20
 #     print("vous etes facturer a ", facture ,"fcfa")
 #    boucles tant_que
-i =0
-while i<5 :
-    i= i+1
-    print("hello world")
+# i =0
+# while i<5 :
+#     i= i+1
+#     print("hello world")
+# else:
+#     print("c'est la fin")
+
+
+
+# projet de creation de calculatrice#
+
+print("== projet de creation d'une calculatrice")
+# saisir de deux nombres a l'utiisateur
+nombre1= float(input("veuillez entrer un nombres : "))
+nombre2 = float(input("veuillez entrer un  deuxieme nombres : "))
+# choix des operations de l'utilisateur 
+print("choisir une operation")
+print("-, soustraction")
+print("*, Multiplication")
+print("/, Division")
+print("+, somme")
+operation =input("l'operation!")
+if operation== "+":
+    print("resultat = ",nombre1+nombre2)
+elif operation=="-":
+      print("resultat = ",nombre1-nombre2)
+elif operation=="*":
+      print("resultat = ",nombre1*nombre2)
+elif operation=="/":
+      if nombre2 !=0:
+             print("resultat = ",nombre1/nombre2)
+      else:
+            print("division invalide ")
 else:
-    print("c'est la fin")
+      print("operateur invalide !")
+            
+                
+
+    
+    
