@@ -36,32 +36,69 @@
 
 # projet de creation de calculatrice#
 
-print("== projet de creation d'une calculatrice")
-# saisir de deux nombres a l'utiisateur
-nombre1= float(input("veuillez entrer un nombres : "))
-nombre2 = float(input("veuillez entrer un  deuxieme nombres : "))
-# choix des operations de l'utilisateur 
-print("choisir une operation")
-print("-, soustraction")
-print("*, Multiplication")
-print("/, Division")
-print("+, somme")
-operation =input("l'operation!")
-if operation== "+":
-    print("resultat = ",nombre1+nombre2)
-elif operation=="-":
-      print("resultat = ",nombre1-nombre2)
-elif operation=="*":
-      print("resultat = ",nombre1*nombre2)
-elif operation=="/":
-      if nombre2 !=0:
-             print("resultat = ",nombre1/nombre2)
-      else:
-            print("division invalide ")
-else:
-      print("operateur invalide !")
-            
-                
-
+# print("== projet de creation d'une calculatrice")
+# # saisir de deux nombres a l'utiisateur
+# nombre1= float(input("veuillez entrer un nombres : "))
+# nombre2 = float(input("veuillez entrer un  deuxieme nombres : "))
+# # choix des operations de l'utilisateur 
+# print("choisir une operation")
+# print("-, soustraction")
+# print("*, Multiplication")
+# print("/, Division")
+# print("+, somme")
+# operation =input("l'operation!")
+# if operation== "+":
+#     print("resultat = ",nombre1+nombre2)
+# elif operation=="-":
+#       print("resultat = ",nombre1-nombre2)
+# elif operation=="*":
+#       print("resultat = ",nombre1*nombre2)
+# elif operation=="/":
+#       if nombre2 !=0:
+#              print("resultat = ",nombre1/nombre2)
+#       else:
+#             print("division invalide ")
+# else:
+#       print("operateur invalide !")
+# les listes en python
+# contenu = [1, 2, 3, 4, 5]
+# contenu.extend([10, 40,565])
+# print(contenu)
+# container = ["orange", "fruts", "pomme", "citroen", "raisin"]
+# container.remove("pomme")
+# print(container)
+# ajout = ["pere", "mere", "zokou"]
+# ajout.append("amour")
+# print(ajout)
+# les slices 
+# object = ["user1", 
+#           "user2", 
+#           "user3",
+#           "user4", 
+#           "user5", 
+#           "user6" 
+#           ]
+# print(object[0:-1])    
+#  listesdes employes
+# listes_des_employes =" je suis un grand dev full-stak "
     
-    
+# listes_des_employes= listes_des_employes.split()
+# print(listes_des_employes)
+#Gestionnaire de liste de tâches (To-Do List) : Permettre d'ajouter, de supprimer et d'afficher des éléments stockés dans une liste.
+taches = []
+print("Ajouter Une Tache")
+while True:
+ print("1.Ajouter Une Tache")
+ print("2.voir Les Taches")
+ print("3.Quitter")
+ choices = input("veuillez entrer une option ou un choix : ")
+ if choices =="1":
+  tache = input("Entrez une nouvelle Taches :")
+  taches.append(tache)
+  print("la tache a eté bien ajoutée :!")
+ if choices== "2":
+  for i in taches :
+   print(i)
+ elif choices  == "3":
+    print("Au revoir !")
+    break
