@@ -102,20 +102,43 @@
 #  print("debut")
 #  print(contenu)
 #  print("fin")
-import random
-a ==2 
-genere = random.randint(1,11)
-if genere > 5 :
-    a =="salut"
-elif genere ==5:
-  a== []
+# import random
+# a ==2 
+# genere = random.randint(1,11)
+# if genere > 5 :
+#     a =="salut"
+# elif genere ==5:
+#   a== []
 
-else:
-   a == 1000
-if genere > 5 :
+# else:
+#    a == 1000
+# if genere > 5 :
    
-   print("c'est un string")
-elif genere ==5 :
-   print("c'est hello")
-elif genere == 1000 :
-   print("c'est un bingo")
+#    print("c'est un string")
+# elif genere ==5 :
+#    print("c'est hello")
+# elif genere == 1000 :
+#    print("c'est un bingo")
+# from pathlib import Path
+# my_dir = Path("fichier.txt")
+# print(my_dir.suffix)
+# #  commentaire 
+# from pathlib import Path
+# name = input("entre un fichier")
+
+my_dictionnaire = {
+    "nom":"doumbia",
+    "age":"25 ans ",
+    "ville": " Abidjan",
+    "sexe":"masculin",
+    "profession":"diplomate"
+}
+my_dictionnaire ["dev"]="fullstrack" 
+# ajouter un element
+my_dictionnaire["age"]= "26 ans "
+# supprimer
+del my_dictionnaire["nom"]
+print(my_dictionnaire)
+# parcourir une liste 
+for i in my_dictionnaire:
+    print(i)
